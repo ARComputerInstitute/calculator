@@ -1,0 +1,18 @@
+Day_1= input("USER ENTER ANY DATE : MM:DD:YYYY :  ")
+TEM_1 = input("Enter your Temp °C : ")
+Day_2= input("USER ENTER ANY DATE : MM:DD:YYYY :  ")
+TEM_2 = input("Enter your Temp °C :")
+Day_3= input("USER ENTER ANY DATE : MM:DD:YYYY :  ")
+TEM_3= input("Enter your Temp °C : ")
+Day_4= input("USER ENTER ANY DATE : MM:DD:YYYY :  ")
+TEM_4= input("Enter your Temp °C :")
+Day_5= input("USER ENTER ANY DATE : MM:DD:YYYY :  ")
+TEM_5= input("Enter your Temp °C :")
+Days=[Day_1,Day_2,Day_3,Day_4,Day_5,]
+Tem=[TEM_1,TEM_2,TEM_3,TEM_4,TEM_5]
+print("Chart")
+print("Date: ",Days[0],"|","Temprature: ",Tem[0],"°C")
+print("Date: ",Days[1],"|","Temprature: ",Tem[1],"°C")
+print("Date: ",Days[2],"|","Temprature: ",Tem[2],"°C")
+print("Date: ",Days[3],"|","Temprature: ",Tem[3],"°C")
+print("Date: ",Days[4],"|","Temprature: ",Tem[4],"°C")

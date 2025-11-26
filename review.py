@@ -1,0 +1,4 @@
+import qrcode
+data = "https://https://www.google.com/search?q=ar+computer&oq=ar&gs_lcrp=EgZjaHJvbWUqDAgBEAAYQxiABBiKBTIGCAAQRRg8MgwIARAAGEMYgAQYigUyDQgCEAAYkQIYgAQYigUyDAgDEAAYQxiABBiKBTIMCAQQABhDGIAEGIoFMg0IBRAuGJECGIAEGIoFMgwIBhAAGEMYgAQYigUyDAgHEAAYQxiABBiKBTIGCAgQRRg8MgwICRAAGEMYgAQYigUyBggKEEUYOTIMCAsQLhhDGIAEGIoFMg8IDBAuGBQYhwIYsQMYgAQyDAgNEAAYQxiABBiKBTIGCA4QRRg80gEIMzEwM2owajSoAg6wAgHxBdVTVs8WADn4&client=ms-android-samsung-ss&sourceid=chrome-mobile&ie=UTF-8#vhid=43:/g/11mv_c6fh5&vssid=reviews-collection-viewer-reviews-fact-entrypoint "
+img=qrcode.make(data)
+img.save("Review Form.png")
